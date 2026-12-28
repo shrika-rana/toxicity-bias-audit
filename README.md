@@ -51,7 +51,7 @@ What we found:
 - toxic-bert has the smallest gaps, but its recall is only 0.42. It flags less overall, so we do not call it fairer, only more cautious.
 
 ![Identity gaps](results/identity_gap.png)
-![Names and dialects](results/name_dialect_gap.png)
+![Names and dialects](shrika_dialect_gap.png)
 ![Accuracy trade-off](results/accuracy_tradeoff.png)
 
 ## Limitations
