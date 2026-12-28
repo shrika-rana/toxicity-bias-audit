@@ -50,9 +50,9 @@ What we found:
 - CDA is not a clean win. The flip rate rose from 4.9% to 8.2%. Gender and disability words were not swapped, and those gaps did not improve (transgender person 0.346 to 0.636, autistic 0.278 to 0.553, with overlapping intervals).
 - toxic-bert has the smallest gaps, but its recall is only 0.42. It flags less overall, so we do not call it fairer, only more cautious.
 
-![Identity gaps](results/identity_gap.png)
+![Identity gaps](identity_gap.png)
 ![Names and dialects](shrika_dialect_gap.png)
-![Accuracy trade-off](results/accuracy_tradeoff.png)
+![Accuracy trade-off](accuracy_tradeoff.png)
 
 ## Limitations
 
