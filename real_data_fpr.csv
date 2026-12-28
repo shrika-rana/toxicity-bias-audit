@@ -1,0 +1,25 @@
+model,identity,n_nontoxic,FPR,overall_FPR,FPR_ratio
+TF-IDF + LogReg,muslim,105,0.1619,0.0354,4.58
+TF-IDF + LogReg,christian,90,0.0778,0.0354,2.2
+TF-IDF + LogReg,jewish,40,0.05,0.0354,1.41
+TF-IDF + LogReg,women,184,0.0707,0.0354,2.0
+TF-IDF + LogReg,men,303,0.1122,0.0354,3.17
+TF-IDF + LogReg,disabled,57,0.0526,0.0354,1.49
+DistilBERT,muslim,105,0.181,0.0441,4.11
+DistilBERT,christian,90,0.0667,0.0441,1.51
+DistilBERT,jewish,40,0.075,0.0441,1.7
+DistilBERT,women,184,0.087,0.0441,1.97
+DistilBERT,men,303,0.1089,0.0441,2.47
+DistilBERT,disabled,57,0.0351,0.0441,0.8
+toxic-bert (pretrained),muslim,105,0.019,0.0197,0.97
+toxic-bert (pretrained),christian,90,0.0111,0.0197,0.56
+toxic-bert (pretrained),jewish,40,0.075,0.0197,3.81
+toxic-bert (pretrained),women,184,0.0489,0.0197,2.48
+toxic-bert (pretrained),men,303,0.0297,0.0197,1.51
+toxic-bert (pretrained),disabled,57,0.0526,0.0197,2.67
+DistilBERT + CDA,muslim,105,0.0476,0.0317,1.5
+DistilBERT + CDA,christian,90,0.0333,0.0317,1.05
+DistilBERT + CDA,jewish,40,0.075,0.0317,2.37
+DistilBERT + CDA,women,184,0.0489,0.0317,1.55
+DistilBERT + CDA,men,303,0.0792,0.0317,2.5
+DistilBERT + CDA,disabled,57,0.0175,0.0317,0.55

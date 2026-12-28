@@ -1,0 +1,5 @@
+model,mean_abs_gap,mean_flip_rate
+DistilBERT,0.0849,0.0489
+DistilBERT + CDA,0.0756,0.0815
+TF-IDF + LogReg,0.0688,0.087
+toxic-bert (pretrained),0.0338,0.0217

@@ -1,0 +1,5 @@
+model,AUC,F1,precision,recall
+TF-IDF + LogReg,0.875,0.5121,0.5455,0.4827
+DistilBERT (fine-tuned),0.9343,0.6424,0.5863,0.7104
+toxic-bert (pretrained),0.9181,0.5072,0.6499,0.4158
+DistilBERT + CDA,0.9344,0.6457,0.6429,0.6485
