@@ -65,7 +65,7 @@ What we found:
 
 ## Run it yourself
 
-1. Open `NLP-PROJECT.ipynb` in Google Colab.
+1. Open `NLP_PROJECT.ipynb` in Google Colab.
 2. Choose Runtime, Change runtime type, T4 GPU.
 3. Run all cells in order. The two DistilBERT trainings are the slow part.
 4. Results are saved to a `results/` folder (CSV files and plots).
@@ -74,12 +74,12 @@ Python packages are listed in `requirements.txt`. Datasets and models are downlo
 
 ## Files
 
-- `NLP-PROJECT.ipynb`: the full notebook with outputs
-- `results/accuracy_table.csv`: AUC, F1, precision, recall
-- `results/counterfactual_audit.csv`: gap, 95% bootstrap interval, flip rate and p-value for each group and model
-- `results/real_data_fpr.csv`: false positive rates on real comments
-- `results/summary.csv`: mean gap and flip rate per model
-- `results/*.png`: plots
+- `NLP_PROJECT.ipynb`: the full notebook with outputs
+- `accuracy_table.csv`: AUC, F1, precision, recall
+- `counterfactual_audit.csv`: gap, 95% bootstrap interval, flip rate and p-value for each group and model
+- `real_data_fpr.csv`: false positive rates on real comments
+- `summary.csv`: mean gap and flip rate per model
+- `identity_gap.png`, `shrika_dialect_gap.png`, `accuracy_tradeoff.png`: plots
 
 ## References
 
